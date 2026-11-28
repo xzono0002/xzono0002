@@ -14,8 +14,11 @@ Sophia is a Computer Science graduate actively pursuing her passion for technolo
 
 ### Other Languages and Tools
 
+<img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+<img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+<img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
+<img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" />
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-<img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" />
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
@@ -24,7 +27,6 @@ Sophia is a Computer Science graduate actively pursuing her passion for technolo
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" />
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" />
 <img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
-<img align="left" width="36px" style="padding-right:20px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" />
 
 &emsp;
 
@@ -33,9 +35,9 @@ Sophia is a Computer Science graduate actively pursuing her passion for technolo
 ### My Top Projects
 
 <p align="left">
+<a href="https://github.com/xzono0002/navi_desk"><img width="300" height="140px" style="padding-right:30px;" src="https://github-readme-stats-xzono0002.vercel.app/api/pin/?username=xzono0002&repo=navi_desk&theme=dracula&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&show_icons=true&show_owner=true" alt="NaviDesk"></a>
 <a href="https://github.com/xzono0002/MediTime"><img width="300" height="140px" style="padding-right:30px;" src="https://github-readme-stats-xzono0002.vercel.app/api/pin/?username=xzono0002&repo=MediTime&theme=dracula&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&show_icons=true&show_owner=true" alt="MediTime">  </a>
 <a href="https://github.com/xzono0002/kaagapAI"><img width="300" height="140px" style="padding-right:30px;" src="https://github-readme-stats-xzono0002.vercel.app/api/pin/?username=xzono0002&repo=kaagapAI&theme=dracula&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&show_icons=true&show_owner=true" alt="kaagapAI">  </a>
-<a href="https://github.com/xzono0002/NCLibrary"><img width="300" height="140px" style="padding-right:30px;" src="https://github-readme-stats-xzono0002.vercel.app/api/pin/?username=xzono0002&repo=NCLibrary&theme=dracula&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&show_icons=true&show_owner=true" alt="NCLibrary"></a>
 <a href="https://github.com/xzono0002/Co-Studify-V1"><img width="300" height="140px" style="padding-right:30px;" src="https://github-readme-stats-xzono0002.vercel.app/api/pin/?username=xzono0002&repo=Co-Studify-V1&theme=dracula&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&show_icons=true&show_owner=true" alt="Co.Studify"></a>
 </p>
 
